@@ -1,0 +1,100 @@
+body {
+      font-family: "Poppins", sans-serif;
+      background: #f7f9fc;
+      margin: 0;
+    }
+
+    /* Hero Section */
+    header.hero {
+      position: relative;
+      background: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1500&q=80") no-repeat center center/cover;
+      color: white;
+      padding: 6rem 1rem;
+      border-radius: 0 0 50px 50px;
+      overflow: hidden;
+    }
+
+    header.hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+    }
+
+    header.hero .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    header.hero h1 {
+      font-weight: 700;
+      font-size: 3rem;
+      text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    header.hero p {
+      font-size: 1.2rem;
+    }
+
+    header.hero .btn-primary {
+            background: linear-gradient(45deg, #4facfe, #00f2fe);
+      border: none;
+      border-radius: 50px;
+      padding: 0.75rem 2rem;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    header.hero .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .card {
+      border: none;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .blog-image {
+      width: 220px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+
+    .card-body h4 {
+      color: #333;
+      transition: color 0.3s;
+    }
+
+    .card-body h4:hover {
+      color: #ff4b7d;
+    }
+
+    .blog-meta span, 
+    .blog-meta small {
+      font-size: 0.9rem;
+      color: #6c757d;
+    }
+
+    .btn-sm {
+      border-radius: 30px;
+      padding: 0.4rem 1rem;
+    }
+
+    .btn-outline-secondary:hover {
+      background: #6c757d;
+      color: #fff;
+    }
+
+    .btn-outline-danger:hover {
+      background: #dc3545;
+      color: #fff;
+    }
